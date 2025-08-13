@@ -1,0 +1,16 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#weatherIcon {
+  width: 80px;
+  height: 80px;
+}
+
+.card {
+  border-radius: 10px;
+}
+
+#forecast .card {
+  background-color: #f8f9fa;
+}
